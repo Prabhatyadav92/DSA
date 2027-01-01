@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Prabhatyadav92/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prabhatyadav92/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Prabhatyadav92/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Prabhatyadav92/DSA/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Prabhatyadav92/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Prabhatyadav92/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/Prabhatyadav92/DSA/tree/master/1201-ugly-number-iii) |
@@ -368,4 +369,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Prabhatyadav92/DSA/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prabhatyadav92/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
